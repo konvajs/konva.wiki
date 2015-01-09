@@ -1,7 +1,11 @@
 KineticJS JavaScript Framework
+
 http://lavrton.github.io/KineticJS/
+
 Original work Copyright (C) 2011 - 2013 by Eric Rowell
+
 Modified work Copyright 2015 Anton Lavrenov
+
 Licensed under the MIT or GPL Version 2 licenses.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
