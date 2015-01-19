@@ -1,4 +1,4 @@
-# early February
+# Early February
 * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
 * change layer while dragging. https://github.com/ericdrowell/KineticJS/issues/601#issuecomment-51738000
 * shape.size() doesn't work.  overloader is probably not hooked up.
@@ -11,6 +11,7 @@
 * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
 * Kinetic.Text() with no config throws exception
 
+# Then
 * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
 * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
 * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
