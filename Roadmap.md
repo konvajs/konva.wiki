@@ -1,6 +1,5 @@
 # Early February
 * change layer while dragging. https://github.com/ericdrowell/KineticJS/issues/601#issuecomment-51738000
-* it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this. 
 * drag and drop layer issues. https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
 * drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
 
