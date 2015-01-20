@@ -1,15 +1,8 @@
 # Early February
-* for attrs that require a width and height, or x and y, enable overloaded for these cases only.
 * change layer while dragging. https://github.com/ericdrowell/KineticJS/issues/601#issuecomment-51738000
-* shape.size() doesn't work.  overloader is probably not hooked up.
 * it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this. 
-* if line points are undefined, you get a js error
 * drag and drop layer issues. https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
-* text defaults are pretty terrible.  Should default to black color, etc.
-* off() with no param should remove all listeners https://github.com/ericdrowell/KineticJS/issues/229
 * drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
-* circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
-* Kinetic.Text() with no config throws exception
 
 # Then
 * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
@@ -44,7 +37,6 @@
 * getWidth() getHeight() for all shapes where possible (https://github.com/ericdrowell/KineticJS/issues/525)
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * Text gradients and patterns
-* take a second look at extend() https://github.com/ericdrowell/KineticJS/pull/497
 * text vertical align (have to get this in because a lot of people need it)
 * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
 * new once() method
