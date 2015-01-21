@@ -1,7 +1,5 @@
 # Early February
-* change layer while dragging. https://github.com/ericdrowell/KineticJS/issues/601#issuecomment-51738000
 * drag and drop layer issues. https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
-* drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
 
 # Then
 * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
