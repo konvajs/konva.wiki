@@ -1,5 +1,5 @@
 # Early February
-* drag and drop layer issues. https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
+
 
 # Then
 * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
@@ -11,11 +11,8 @@
 * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
 * remove animation._handleAnimation.  make sure only one RAF is active at a time.
 * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
-* when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating
 * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the image width and height is defaulted to the original image width and height
-* applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
 * moveTo() needs to reassign animation nodes
-* destroy() needs to also remove event handlers etc.
 * ability to access a node's tweens.  Maybe even support tween selectors.
 * create special animation mechanism when the layer only contains sprites https://github.com/ericdrowell/KineticJS/issues/700
 * consider enabling an array of nodes for a tween.  It would be interesting to be able to tween the same properties of multiple nodes with a single tween.
