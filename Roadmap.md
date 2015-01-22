@@ -2,6 +2,8 @@
 Hmmm...
 
 # Then
+* Custom clip https://github.com/ericdrowell/KineticJS/issues/575
+* Path Shape getSize returns 0 width 0 height https://github.com/ericdrowell/KineticJS/issues/525#issuecomment-21231678
 * Minification friendly https://github.com/ericdrowell/KineticJS/issues/331
 * Cached Image does not show border anymore https://github.com/ericdrowell/KineticJS/issues/1041
 * Shadow color not working as expected https://github.com/ericdrowell/KineticJS/issues/1036
