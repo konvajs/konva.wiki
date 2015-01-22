@@ -2,6 +2,15 @@
 
 
 # Then
+* Cached Image does not show border anymore https://github.com/ericdrowell/KineticJS/issues/1041
+* Shadow color not working as expected https://github.com/ericdrowell/KineticJS/issues/1036
+* cache offset for stroke and shadow
+* Font weight (bold) IE bug https://github.com/ericdrowell/KineticJS/issues/1001
+* Shadow applied incorrect on scale https://github.com/ericdrowell/KineticJS/issues/960
+* Problem with image.cache(). when scale is set https://github.com/ericdrowell/KineticJS/issues/957
+* Add OnUpdate callback for tweens
+* getBoundingClientRect https://github.com/ericdrowell/KineticJS/issues/903
+* [FEATURE] Add `quality` param to cache function. https://github.com/ericdrowell/KineticJS/issues/763
 * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
 * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
 * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
