@@ -2,6 +2,7 @@
 Hmmm...
 
 # Then
+* Minification friendly https://github.com/ericdrowell/KineticJS/issues/331
 * Cached Image does not show border anymore https://github.com/ericdrowell/KineticJS/issues/1041
 * Shadow color not working as expected https://github.com/ericdrowell/KineticJS/issues/1036
 * cache offset for stroke and shadow
