@@ -1,5 +1,5 @@
-# Early February
-
+# 5.2.1 Early February
+Hmmm...
 
 # Then
 * Cached Image does not show border anymore https://github.com/ericdrowell/KineticJS/issues/1041
@@ -32,7 +32,7 @@
 * getWidth() getHeight() for all shapes where possible (https://github.com/ericdrowell/KineticJS/issues/525)
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * Text gradients and patterns
-* text vertical align (have to get this in because a lot of people need it)
+* text vertical align (have to get this in because a lot of people need it) https://github.com/ericdrowell/KineticJS/issues/281
 * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
 * new once() method
 * ability to blend shapes together, i.e. composites such as multiply
