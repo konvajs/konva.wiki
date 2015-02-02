@@ -1,6 +1,7 @@
 # 5.2.2 Late February
 * rethink cache function
 * new `hitStroke` property (for performace)
+* typescript defs
 
 # Then
 * Custom clip https://github.com/ericdrowell/KineticJS/issues/575
