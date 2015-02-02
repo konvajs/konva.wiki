@@ -1,5 +1,6 @@
-# 5.2.1 Early February
-Hmmm...
+# 5.2.2 Late February
+* rethink cache function
+* new `hitStroke` property (for performace)
 
 # Then
 * Custom clip https://github.com/ericdrowell/KineticJS/issues/575
