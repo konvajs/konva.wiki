@@ -47,3 +47,4 @@
 * full screen mode
 * Animation and FRAF + use more than one instance: https://github.com/ericdrowell/KineticJS/issues/494
 * Node proportion sync: https://github.com/ericdrowell/KineticJS/issues/225
+* Line `size()`
