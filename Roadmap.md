@@ -1,6 +1,5 @@
 # 0.7.5 Late February
 * rethink cache function
-* typescript defs
 * simplify layer.clear
 * check text with stroke and shadow
 
