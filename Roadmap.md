@@ -1,4 +1,4 @@
-# 5.2.2 Late February
+# 0.7.5 Late February
 * rethink cache function
 * new `hitStroke` property (for performace)
 * typescript defs
