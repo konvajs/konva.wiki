@@ -2,6 +2,8 @@
 * rethink cache function
 * new `hitStroke` property (for performace)
 * typescript defs
+* simplify layer.clear
+* check text with stroke and shadow
 
 # Then
 * Custom clip https://github.com/ericdrowell/KineticJS/issues/575
