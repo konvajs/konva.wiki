@@ -1,6 +1,5 @@
 # 0.7.5 Late February
 * rethink cache function
-* new `hitStroke` property (for performace)
 * typescript defs
 * simplify layer.clear
 * check text with stroke and shadow
