@@ -1,9 +1,7 @@
 # 0.7.5 Late February
 
-* simplify layer.clear
 * check text with stroke and shadow
-* check shadow with scale (http://jsfiddle.net/qDPq8/3/)
-* Shadow color not working as expected (http://jsfiddle.net/dod0tm6f/1/)
+* Shadow color not working as expected (http://jsfiddle.net/dod0tm6f/1/) (REMOVE All color attributes?!?!)
 * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
 
 # Then
