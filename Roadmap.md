@@ -1,10 +1,13 @@
-# 0.7.5 Late February
+# 0.9.0 Late February
 
-* check text with stroke and shadow
-* Shadow color not working as expected (http://jsfiddle.net/dod0tm6f/1/) (REMOVE All color attributes?!?!)
-* provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
+* Color tweens
 
-# Then
+### Sizes
+
+* Konva.Line.getSize()
+* Konva.Group.getSize()
+* getBoundingClientRect
+* Path Shape getSize returns 0 width 0 height
 
 ### Cache and toImage problems
 
@@ -22,15 +25,10 @@
 * check image stroke, cache, filter
 * cache offset for stroke and shadow
 
-### Sizes
 
-* Konva.Line.getSize()
-* Konva.Group.getSize()
-* getBoundingClientRect
-* Path Shape getSize returns 0 width 0 height
+## Then:
 
-
-* optional buffer canvas
+* Shadow color not working as expected (http://jsfiddle.net/dod0tm6f/1/) (REMOVE All color attributes?!?!)
 * transforming tool
 * Custom clip function
 * incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884)(https://github.com/ericdrowell/KineticJS/issues/888)
