@@ -1,30 +1,7 @@
 # 0.9.0 Late February
 
 * Color tweens
-
-### Sizes
-
-* Konva.Line.getSize()
-* Konva.Group.getSize()
-* getBoundingClientRect
-* Path Shape getSize returns 0 width 0 height
-
-### Cache and toImage problems
-
-* HIDPI
-	http://www.html5rocks.com/en/tutorials/canvas/hidpi/
-	https://github.com/kzhdev/KineticJS/commit/bb51ffe701a84483bf82adca5618337e1b54f400
-	https://github.com/ericdrowell/KineticJS/issues/750)
-* check a case when shape is not not in layer and has opacity and stroke
-* quality parametr while caching
-* cache group inside another group. (see https://github.com/ericdrowell/KineticJS/issues/780)
-* shape transformations are applied twice
-* Cache canvas by default is not large enough to hold the entire transformed shape
-* caching scaled image + pixelRatio. (https://github.com/ericdrowell/KineticJS/issues/889)
-* also look here: http://jsfiddle.net/pronebird/76kuLhmu/
-* check image stroke, cache, filter
-* cache offset for stroke and shadow
-
+* `transition` method.
 
 ## Then:
 
