@@ -1,6 +1,5 @@
 # 0.9.0 Late February
 
-* Color tweens
 * `transition` method.
 
 ## Then:
