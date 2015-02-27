@@ -1,19 +1,18 @@
-# 0.9.0 Late February
+# 0.10.0 April
 
-* `transition` method.
+* code cleaning
+* remove all color attributes (fillRed, strokeBlue, etc)
+* custom clip
+* incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884)(https://github.com/ericdrowell/KineticJS/issues/888)
+* clipping regions + shadows causes JS error
+* stroke for Sprite
+* Minification friendly
+* Otherwise, when applying opacity or shadows to a container level, the result is not correct
 
 ## Then:
 
-* Shadow color not working as expected (http://jsfiddle.net/dod0tm6f/1/) (REMOVE All color attributes?!?!)
 * transforming tool
-* Custom clip function
-* incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884)(https://github.com/ericdrowell/KineticJS/issues/888)
-* stroke for Sprite
-* Minification friendly
 * Add OnUpdate callback for tweens
-* node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
-* clipping regions + shadows causes JS error
-* Otherwise, when applying opacity or shadows to a container level, the result is not correct
 * remove animation._handleAnimation.  make sure only one RAF is active at a time.
 * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the image width and height is defaulted to the original image width and height
 * moveTo() needs to reassign animation nodes and look at Tweens
