@@ -3,7 +3,7 @@
 * code cleaning
 * remove all color attributes (fillRed, strokeBlue, etc)
 * custom clip
-* incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884)(https://github.com/ericdrowell/KineticJS/issues/888)
+* incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884) (https://github.com/ericdrowell/KineticJS/issues/888)
 * clipping regions + shadows causes JS error
 * stroke for Sprite
 * Minification friendly
