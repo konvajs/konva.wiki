@@ -6,8 +6,7 @@
 * incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884) (https://github.com/ericdrowell/KineticJS/issues/888)
 * clipping regions + shadows causes JS error
 * stroke for Sprite
-* Minification friendly
-* Otherwise, when applying opacity or shadows to a container level, the result is not correct
+* `Konva.Image.fromURL` method
 
 ## Then:
 
