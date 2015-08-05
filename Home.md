@@ -2,7 +2,7 @@ Welcome to the Konva wiki!
 
 # Roadmap
 
-## 0.10.0 June
+## 0.10.0 September
 
 * code cleaning
 * custom clip
