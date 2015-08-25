@@ -1,6 +1,6 @@
-KineticJS JavaScript Framework
+Konva JavaScript Framework
 
-http://lavrton.github.io/KineticJS/
+http://konvajs.github.io/
 
 Original work Copyright (C) 2011 - 2013 by Eric Rowell
 
