@@ -4,11 +4,8 @@ Welcome to the Konva wiki!
 
 ## 0.10.0 September
 
-* code cleaning
 * custom clip
 * test with pixelRatio = 2
-* incorrect hit area (pixelRatio+clip scenario) (https://github.com/ericdrowell/KineticJS/issues/884) (https://github.com/ericdrowell/KineticJS/issues/888)
-* clipping regions + shadows causes JS error
 * stroke for Sprite
 
 ## Then:
