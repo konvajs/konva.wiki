@@ -4,7 +4,7 @@ http://konvajs.github.io/
 
 Original work Copyright (C) 2011 - 2013 by Eric Rowell
 
-Modified work Copyright 2015 Anton Lavrenov
+Modified work Copyright 2015-2016 Anton Lavrenov
 
 Licensed under the MIT or GPL Version 2 licenses.
 
